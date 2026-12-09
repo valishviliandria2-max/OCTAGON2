@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OCTAGON — The Fight Never Stops</title>
+  <meta name="description" content="Your home for UFC fight night: featured bouts, fighter profiles, rankings and the latest octagon news.">
+  <meta name="keywords" content="UFC, MMA, fighters, fight night, octagon, rankings">
+  <meta name="theme-color" content="#101010">
+  <meta property="og:title" content="OCTAGON — The Fight Never Stops">
+  <meta property="og:description" content="Meet the fighters. Feel the fight. Explore the world of the octagon.">
+  <meta property="og:type" content="website">
+  <meta name="robots" content="index, follow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <label class="brand" for="page-home">OCTA<span>GON</span><i>.</i></label>
+    <input class="menu-toggle" type="checkbox" id="menu-toggle" aria-label="Toggle navigation">
+    <label class="menu-button" for="menu-toggle"><span></span><span></span><span></span><b>MENU</b></label>
+    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light mode" aria-pressed="false"><span aria-hidden="true">☀</span><span class="theme-label">LIGHT MODE</span></button>
+    <nav class="nav-links" aria-label="Main navigation">
+      <label class="nav-page" for="page-home">Home</label>
+      <label class="nav-page" for="page-event">Fight night</label>
+      <label class="nav-page" for="page-fighters">Fighters</label>
+      <label class="nav-page" for="page-rankings">Rankings</label>
+      <label class="nav-page" for="page-events">Events</label>
+      <label class="nav-page" for="page-news">Stories</label>
+      <label class="nav-cta" for="page-contact">Get in touch <span>↗</span></label>
+    </nav>
+  </header>
+
+  <input class="page-radio" type="radio" name="page" id="page-home" checked>
+  <input class="page-radio" type="radio" name="page" id="page-event">
+  <input class="page-radio" type="radio" name="page" id="page-fighters">
+  <input class="page-radio" type="radio" name="page" id="page-rankings">
+  <input class="page-radio" type="radio" name="page" id="page-events">
+  <input class="page-radio" type="radio" name="page" id="page-news">
+  <input class="page-radio" type="radio" name="page" id="page-contact">
+
+  <main>
+    <section class="hero page" id="home">
+      <div class="hero-grain"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span class="live-dot"></span> THE HOME OF THE OCTAGON</p>
+        <h1>BUILT<br>FOR THE <em>FIGHT.</em></h1>
+        <p class="hero-copy">Every round has a story. Every fighter has a reason.<br>Step inside and feel the rush.</p>
+        <div class="hero-actions">
+          <label class="button button-red" for="page-event">Explore fight night <span>↗</span></label>
+          <label class="text-link" for="page-fighters">Meet the fighters <span>↓</span></label>
+        </div>
+      </div>
+      <div class="hero-stamp"><strong>01</strong><span>NO EASY<br>ROUNDS</span></div>
+      <div class="hero-bottom"><span>LAS VEGAS · EST. IN THE OCTAGON</span><span>SCROLL TO EXPLORE ↓</span></div>
+    </section>
+
+
+    <section class="home-section section-pad page home-extra" id="home-featured">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE NEXT GENERATION OF FIGHT CULTURE</p><h2>INSIDE THE <em>OCTAGON</em></h2></div>
+        <p class="heading-note">Explore the athletes, events and stories<br>that make every fight night matter.</p>
+      </div>
+      <div class="home-feature-grid">
+        <article class="home-feature home-feature-red">
+          <span class="feature-kicker">01 / THE ATHLETES</span><h3>MEET THE<br>FIGHTERS.</h3>
+          <label class="button button-dark" for="page-fighters">EXPLORE FIGHTERS ↗</label>
+          <span class="feature-watermark">F</span>
+        </article>
+        <article class="home-feature home-feature-dark">
+          <span class="feature-kicker">02 / THE COMPETITION</span><h3>UPCOMING<br>EVENTS.</h3>
+          <label class="button button-red" for="page-events">VIEW EVENTS ↗</label>
+          <span class="feature-watermark">E</span>
+        </article>
+        <article class="home-feature home-feature-paper">
+          <span class="feature-kicker">03 / THE ORDER</span><h3>WHO'S<br>ON TOP?</h3>
+          <label class="button button-dark" for="page-rankings">SEE RANKINGS ↗</label>
+          <span class="feature-watermark">#</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="home-section section-pad page home-extra home-up-next">
+      <div class="section-heading">
+        <div><p class="eyebrow">MARK YOUR CALENDAR</p><h2>UPCOMING <em>FIGHTS</em></h2></div>
+        <label class="text-link" for="page-events">ALL EVENTS ↗</label>
+      </div>
+      <div class="home-event-row">
+        <div><span class="mini-label">FEATURED EVENT</span><h3>FIGHT NIGHT <em>01</em></h3><p>Three featured matchups · Full card preview</p></div>
+        <div class="home-event-date"><strong>UP NEXT</strong><span>EVENT DETAILS</span></div>
+        <label class="button button-red" for="page-events">VIEW FIGHT CARD ↗</label>
+      </div>
+      <p class="fiction-note">Demo event data for the OCTAGON website concept. Confirm official event details before publishing.</p>
+    </section>
+
+    <section class="home-section section-pad page home-extra home-rank-preview">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE TOP OF THE FOOD CHAIN</p><h2>POUND FOR <em>POUND</em></h2></div>
+        <label class="text-link" for="page-rankings">FULL RANKINGS ↗</label>
+      </div>
+      <div class="rank-preview-list">
+        <div><b>01</b><span>Ilia Topuria</span><small>GEORGIA</small><strong>LIGHTWEIGHT</strong></div>
+        <div><b>02</b><span>Islam Makhachev</span><small>RUSSIA</small><strong>WELTERWEIGHT</strong></div>
+        <div><b>03</b><span>Charles oliveira</span><small>BRAZIL</small><strong>LIGHTWEIGHT</strong></div>
+      </div>
+    </section>
+
+    <section class="event section-pad page" id="event">
+      <div class="section-heading">
+        <div><p class="eyebrow">UP NEXT · SATURDAY NIGHT</p><h2>FIGHT <em>NIGHT</em></h2></div>
+        <label class="text-link" for="page-contact">Get event updates <span>↗</span></label>
+      </div>
+      <article class="main-event">
+        <div class="event-mark"><span>OCTAGON</span><b>MAIN EVENT</b></div>
+        <div class="versus">
+          <div class="fighter-side"><span class="fighter-number">01 / RED CORNER</span><h3><br>ILIA TOPURIA</h3><p>LIGHTWEIGHT · 155 LB</p></div>
+          <div class="versus-mark">VS</div>
+          <div class="fighter-side right"><span class="fighter-number">02 / BLUE CORNER</span><h3>THE<br>JUSTIN GAETHJE</h3><p>LIGHTWEIGHT · 155 LB</p></div>
+        </div>
+        <div class="event-footer">
+          <span>5 ROUNDS · TITLE BOUT</span>
+          <span>THE OCTAGON · LAS VEGAS, NV</span>
+          <label for="page-contact">GET ON THE LIST ↗</label>
+        </div>
+      </article>
+      <div class="event-note"><span class="live-dot"></span> FIGHT CARD SUBJECT TO CHANGE <span>·</span> ALL TIMES LOCAL</div>
+    </section>
+
+    <section class="fighters section-pad page" id="fighters">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE PEOPLE WHO STEP UP</p><h2>MEET THE <em>FIGHTERS</em></h2></div>
+        <p class="heading-note">Different paths. One cage.<br>Every fighter has a story.</p>
+      </div>
+      <div class="fighter-grid">
+        <article class="profile-card" tabindex="0" role="button" aria-label="View Ilia Topuria profile" data-name="Ilia Topuria" data-record="17–1–0" data-country="GEORGIA" data-division="LIGHTWEIGHT" data-style="STRIKER" data-bio="Ilia “El Matador” Topuria is a Georgian-Spanish mixed martial artist known for sharp boxing and an aggressive approach."><span class="card-index">01</span><img class="fighter-photo" loading="lazy" decoding="async" src="https://ufc.com/images/styles/athlete_bio_full_body/s3/2024-10/TOPURIA_ILIA_L_BELT_10-26.png?itok=d1tUKOic" alt="Ilia Topuria, El Matador"><div class="card-info"><span>LIGHTWEIGHT · GEORGIA</span><h3>Ilia<br>“El Matador” Topuria</h3><p>17–1–0 <b>·</b> STRIKER</p></div></article>
+
+        <article class="profile-card" tabindex="0" role="button" aria-label="View Merab Dvalishvili profile" data-name="Merab Dvalishvili" data-record="21–6–0" data-country="GEORGIA" data-division="BANTAMWEIGHT" data-style="WRESTLER" data-bio="Merab “The Machine” Dvalishvili is known for relentless pace, wrestling pressure and high-volume takedowns."><span class="card-index">02</span><img class="fighter-photo" loading="lazy" decoding="async" src="https://ufc.com/images/styles/athlete_bio_full_body/s3/2022-08/DVALISHVILI_MERAB_L_08-20.png?itok=pJJHpIxj" alt="Merab Dvalishvili, The Machine"><div class="card-info"><span>BANTAMWEIGHT · GEORGIA</span><h3>Merab<br>“The Machine” Dvalishvili</h3><p>21–6–0 <b>·</b> WRESTLER</p></div></article>
+
+        <article class="profile-card" tabindex="0" role="button" aria-label="View Islam Makhachev profile" data-name="Islam Makhachev" data-record="—" data-country="RUSSIA" data-division="WELTERWEIGHT" data-style="GRAPPLER" data-bio="Islam Makhachev is an elite grappler whose game is built around control, pressure and submission threats."><span class="card-index">03</span><img class="fighter-photo" loading="lazy" decoding="async" src="https://a.espncdn.com/i/headshots/mma/players/full/3332412.png" alt="Islam Makhachev"><div class="card-info"><span>WELTERWEIGHT · RUSSIA</span><h3>Islam<br>Makhachev</h3><p>SAMBO · GRAPPLER</p></div></article>
+
+        <article class="profile-card" tabindex="0" role="button" aria-label="View Alex Pereira profile" data-name="Alex Pereira" data-record="—" data-country="BRAZIL" data-division="LIGHT HEAVYWEIGHT" data-style="STRIKER" data-bio="Alex “Poatan” Pereira is a powerful striker with a decorated kickboxing background."><span class="card-index">04</span><img class="fighter-photo" loading="lazy" decoding="async" src="https://www.ufc.com/images/styles/athlete_bio_full_body/s3/2025-03/PEREIRA_ALEX_L_BELT_03-08.png?itok=Navo2vct" alt="Alex Pereira"><div class="card-info"><span>LIGHT HEAVYWEIGHT · BRAZIL</span><h3>Alex<br>“Poatan” Pereira</h3><p>KICKBOXING · STRIKER</p></div></article>
+
+        <article class="profile-card" tabindex="0" role="button" aria-label="View Max Holloway profile" data-name="Max Holloway" data-record="—" data-country="USA" data-division="LIGHTWEIGHT" data-style="STRIKER" data-bio="Max “Blessed” Holloway is known for pace, volume striking and outstanding boxing combinations."><span class="card-index">05</span><img class="fighter-photo" loading="lazy" decoding="async" src="https://r2.thesportsdb.com/images/media/player/render/s1gfy11594584022.png" alt="Max Holloway"><div class="card-info"><span>LIGHTWEIGHT · USA</span><h3>Max<br>“Blessed” Holloway</h3><p>BOXING · STRIKER</p></div></article>
+
+        <article class="profile-card" tabindex="0" role="button" aria-label="View Khamzat Chimaev profile" data-name="Khamzat Chimaev" data-record="—" data-country="UAE" data-division="MIDDLEWEIGHT" data-style="GRAPPLER" data-bio="Khamzat “Borz” Chimaev is known for explosive wrestling and aggressive grappling."><span class="card-index">06</span><img class="fighter-photo" loading="lazy" decoding="async" src="https://dmxg5wxfqgb4u.cloudfront.net/styles/athlete_bio_full_body/s3/2021-11/71660%252Fprofile-galery%252Ffullbodyleft-picture%252FCHIMAEV_KHAMZAT_L_10-30.png?itok=V9OsChbC" alt="Khamzat Chimaev"><div class="card-info"><span>MIDDLEWEIGHT · UAE</span><h3>Khamzat<br>“Borz” Chimaev</h3><p>WRESTLING · GRAPPLER</p></div></article>
+
+        <article class="profile-card" tabindex="0" role="button" aria-label="View Sean O’Malley profile" data-name="Sean O’Malley" data-record="—" data-country="USA" data-division="BANTAMWEIGHT" data-style="STRIKER" data-bio="Sean “Suga” O’Malley is a creative striker with precise distance management."><span class="card-index">07</span><img class="fighter-photo" loading="lazy" decoding="async" src="https://dmxg5wxfqgb4u.cloudfront.net/styles/athlete_bio_full_body/s3/2024-03/OMALLEY_SEAN_BELT_L_03-09.png?itok=1XrvvVTW" alt="Sean O’Malley"><div class="card-info"><span>BANTAMWEIGHT · USA</span><h3>Sean<br>“Suga” O&#8217;Malley</h3><p>STRIKING · KICKBOXING</p></div></article>
+
+        <article class="profile-card" tabindex="0" role="button" aria-label="View Amanda Nunes profile" data-name="Amanda Nunes" data-record="—" data-country="BRAZIL" data-division="BANTAMWEIGHT" data-style="ALL-ROUNDER" data-bio="Amanda “The Lioness” Nunes is widely regarded as one of the most accomplished fighters in women's MMA."><span class="card-index">08</span><img class="fighter-photo" loading="lazy" decoding="async" src="https://dmxg5wxfqgb4u.cloudfront.net/styles/athlete_bio_full_body/s3/2021-12/0bc89f79-fead-4048-98a4-daa3e10d1d04%252FNUNES_AMANDA_L_BELT_12-11.png?itok=n_Qiatj-" alt="Amanda Nunes"><div class="card-info"><span>BANTAMWEIGHT · BRAZIL</span><h3>Amanda<br>“The Lioness” Nunes</h3><p>STRIKING · GRAPPLING</p></div></article>
+
+        <article class="profile-card" tabindex="0" role="button" aria-label="View Israel Adesanya profile" data-name="Israel Adesanya" data-record="—" data-country="NIGERIA" data-division="MIDDLEWEIGHT" data-style="STRIKER" data-bio="Israel Adesanya is known for technical kickboxing, feints and counter-striking."><span class="card-index">09</span><img class="fighter-photo" loading="lazy" decoding="async" src="https://ufc.com/images/styles/athlete_bio_full_body/s3/2025-01/ADESANYA_ISRAEL_L_02-01.png?itok=20837Ryn" alt="Israel Adesanya"><div class="card-info"><span>MIDDLEWEIGHT · NIGERIA</span><h3>Israel<br>“The Last Stylebender” Adesanya</h3><p>KICKBOXING · STRIKER</p></div></article>
+
+        <article class="profile-card" tabindex="0" role="button" aria-label="View Conor McGregor profile" data-name="Conor McGregor" data-record="—" data-country="IRELAND" data-division="LIGHTWEIGHT" data-style="STRIKER" data-bio="Conor “The Notorious” McGregor is known for left-hand counter-striking and confident distance control."><span class="card-index">10</span><img class="fighter-photo" loading="lazy" decoding="async" src="https://dmxg5wxfqgb4u.cloudfront.net/styles/athlete_bio_full_body/s3/2021-07/MCGREGOR_CONOR_L_07-10.png?itok=xbg9Kwfj" alt="Conor McGregor"><div class="card-info"><span>LIGHTWEIGHT · IRELAND</span><h3>Conor<br>“The Notorious” McGregor</h3><p>BOXING · STRIKER</p></div></article>
+
+        <article class="profile-card" tabindex="0" role="button" aria-label="View Jon Jones profile" data-name="Jon Jones" data-record="—" data-country="USA" data-division="HEAVYWEIGHT" data-style="ALL-ROUNDER" data-bio="Jon “Bones” Jones is known for creative range management, wrestling and varied striking."><span class="card-index">11</span><img class="fighter-photo" loading="lazy" decoding="async" src="https://dmxg5wxfqgb4u.cloudfront.net/styles/athlete_bio_full_body/s3/2023-03/JONES_JON_L_BELT_03_04.png?itok=P6J6DQpm" alt="Jon Jones"><div class="card-info"><span>HEAVYWEIGHT · USA</span><h3>Jon<br>“Bones” Jones</h3><p>WRESTLING · ALL-ROUNDER</p></div></article>
+      </div>
+      <p class="fiction-note">Fighter profiles show UFC athletes. Some fighters are retired or compete in different divisions.</p>
+    </section>
+
+
+    <section class="section-pad page directory-page" id="events-page">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE ROAD TO FIGHT NIGHT</p><h2>UPCOMING <em>EVENTS</em></h2></div>
+        <p class="heading-note">Fight cards, featured matchups<br>and dates to keep an eye on.</p>
+      </div>
+      <div class="event-list">
+        <article class="event-list-card">
+          <div class="event-list-top"><span>OCTAGON SERIES · EVENT 01</span><b>UPCOMING</b></div>
+          <div class="event-list-main"><div><small>MAIN EVENT · LIGHTWEIGHT</small><h3>TOPURIA <em>VS</em> Paddy Pimblet</h3><p>Five rounds · Main event showcase</p></div><div class="event-date"><strong>01</strong><span>DATE TBA</span></div></div>
+          <div class="event-list-bottom"><span>FEATURED BOUT</span><span>FULL CARD ANNOUNCEMENT PENDING</span></div>
+        </article>
+        <article class="event-list-card">
+          <div class="event-list-top"><span>OCTAGON SERIES · EVENT 02</span><b>UPCOMING</b></div>
+          <div class="event-list-main"><div><small>CO-MAIN EVENT · BANTAMWEIGHT</small><h3>MERAB Dvalishvili<em>VS</em> Peter Yan</h3><p>Five rounds · Featured matchup</p></div><div class="event-date"><strong>02</strong><span>DATE TBA</span></div></div>
+          <div class="event-list-bottom"><span>FEATURED BOUT</span><span>DEMO MATCHUP</span></div>
+        </article>
+        <article class="event-list-card event-list-card-muted">
+          <div class="event-list-top"><span>MORE EVENTS</span><b>COMING SOON</b></div>
+          <div class="event-list-main"><div><small>STAY TUNED</small><h3>THE NEXT <em>CHAPTER.</em></h3><p>New event announcements will appear here.</p></div><div class="event-date"><strong>03</strong><span>SOON</span></div></div>
+          <div class="event-list-bottom"><span>OCTAGON</span><span>THE FIGHT NEVER STOPS</span></div>
+        </article>
+      </div>
+      <p class="fiction-note">OCTAGON is an independent fan project. Event names, dates and matchups shown here are illustrative demo content, not official fight announcements.</p>
+    </section>
+
+    <section class="section-pad page directory-page rankings-page" id="rankings-page">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE DIVISION LEADERS</p><h2>FIGHTER <em>RANKINGS</em></h2></div>
+        <p class="heading-note">A demo leaderboard built for the<br>OCTAGON experience.</p>
+      </div>
+      <div class="ranking-tabs" role="group" aria-label="Ranking category">
+        <button class="ranking-tab active" data-division="p4p">POUND FOR POUND</button>
+        <button class="ranking-tab" data-division="lightweight">LIGHTWEIGHT</button>
+        <button class="ranking-tab" data-division="welterweight">WELTERWEIGHT</button>
+        <button class="ranking-tab" data-division="middleweight">MIDDLEWEIGHT</button>
+      </div>
+      <div class="ranking-table-wrap">
+        <table class="ranking-table">
+          <thead><tr><th>RANK</th><th>FIGHTER</th><th>COUNTRY</th><th>DIVISION</th><th>STYLE</th></tr></thead>
+          <tbody id="ranking-rows">
+            <tr><td class="rank-number">01</td><td class="rank-name">Ilia Topuria</td><td>GEORGIA</td><td>LIGHTWEIGHT</td><td>STRIKER</td></tr>
+            <tr><td class="rank-number">02</td><td class="rank-name">Islam Makhachev</td><td>RUSSIA</td><td>WELTERWEIGHT</td><td>GRAPPLER</td></tr>
+            <tr><td class="rank-number">03</td><td class="rank-name">Charles oliveira</td><td>BRAZIL</td><td>LIGHTWEIGHT</td><td>JIU-JITSU</td></tr>
+            <tr><td class="rank-number">04</td><td class="rank-name">Alex Volkanowski</td><td>Australia</td><td>FEATHERWEIGHT</td><td>WRESTLER/STRIKING</td></tr>
+            <tr><td class="rank-number">05</td><td class="rank-name">Justin Gaethje</td><td>USA</td><td>LIGHTWEIGHT</td><td>KICKBOXING</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="fiction-note">Rankings are sample website content, not official or current UFC rankings. Update the list and sources before public release.</p>
+    </section>
+
+    <section class="stories section-pad page" id="news">
+      <div class="section-heading"><div><p class="eyebrow">FROM INSIDE THE CAGE</p><h2>THE LATEST <em>STORIES</em></h2></div><span class="issue">ISSUE NO. 08 / 2026</span></div>
+      <div class="story-grid">
+        <article class="story story-feature"><span class="story-tag">FIGHT CULTURE · 06 MIN READ</span><div><h3>THE WORK<br>BEHIND THE WALKOUT</h3><label for="page-contact">READ THE STORY ↗</label></div><span class="story-bg">08</span></article>
+        <article class="story story-small"><span class="story-tag">TRAINING · 04 MIN READ</span><h3>ROUND AFTER<br>ROUND AFTER<br>ROUND.</h3><label for="page-contact">READ THE STORY ↗</label></article>
+      </div>
+    </section>
+
+    <section class="contact section-pad page" id="contact">
+      <div class="contact-copy">
+        <p class="eyebrow">STAY IN THE FIGHT</p>
+        <h2>YOUR FRONT<br>ROW <em>STARTS HERE.</em></h2>
+        <p>Fight night updates, new stories and octagon moments — delivered when it matters.</p>
+        <div class="contact-detail"><span>NO SPAM. JUST FIGHT CULTURE.</span><a href="mailto:hello@example.com">HELLO@EXAMPLE.COM ↗</a></div>
+      </div>
+      <form class="signup-form" action="mailto:hello@example.com" method="post" enctype="text/plain">
+        <label for="name">YOUR NAME</label>
+        <input id="name" name="name" type="text" placeholder="Name" required>
+        <label for="email">EMAIL ADDRESS</label>
+        <input id="email" name="email" type="email" placeholder="you@example.com" required>
+        <label for="interest">WHAT ARE YOU HERE FOR?</label>
+        <select id="interest" name="interest">
+          <option>Fight night updates</option>
+          <option>Fighter stories</option>
+          <option>Partnerships</option>
+        </select>
+        <label class="consent"><input type="checkbox" required> I agree to receive occasional updates.</label>
+        <button class="button button-red" type="submit">JOIN THE LIST <span>↗</span></button>
+        <p class="form-note">Demo form: submit opens your email app. Replace hello@example.com with your email address.</p>
+      </form>
+    </section>
+
+    <dialog class="fighter-dialog" id="fighter-dialog" aria-labelledby="dialog-name">
+      <button class="dialog-close" type="button" aria-label="Close fighter profile">×</button>
+      <div class="dialog-visual"><img id="dialog-photo" src="" alt=""><span class="dialog-kicker">OCTAGON FIGHTER PROFILE</span></div>
+      <div class="dialog-content">
+        <p class="eyebrow" id="dialog-division"></p>
+        <h2 id="dialog-name">FIGHTER NAME</h2>
+        <p class="dialog-nickname" id="dialog-nickname"></p>
+        <div class="dialog-stats">
+          <div><small>RECORD</small><strong id="dialog-record">—</strong></div>
+          <div><small>COUNTRY</small><strong id="dialog-country">—</strong></div>
+          <div><small>FIGHTING STYLE</small><strong id="dialog-style">—</strong></div>
+        </div>
+        <p id="dialog-bio" class="dialog-bio"></p>
+        <p class="dialog-disclaimer">Profile details are illustrative and may need verification before publishing.</p>
+      </div>
+    </dialog>
+  </main>
+
+  <footer class="site-footer">
+    <label class="brand" for="page-home">OCTA<span>GON</span><i>.</i></label>
+    <span>MADE FOR THE MOMENT BEFORE THE BELL.</span>
+    <label for="page-home">HOME ↑</label>
+  </footer>
+  <script src="script.js" defer></script>
+</body>
+</html>
